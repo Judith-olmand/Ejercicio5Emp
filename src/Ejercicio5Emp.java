@@ -1,13 +1,11 @@
-//TIP Para <b>ejecutar</b> el código, pulsar <shortcut actionId="Run"/> o
-// Haz clic en el ícono <icon src="AllIcons.Actions.Execute"/> del margen.
-void main() {
-  //TIP Pulsa <shortcut actionId="ShowIntentionActions"/> con tu cursor en el texto resaltado
-  // para ver cómo IntelliJ IDEA sugiere corregirlo.
-  IO.println(String.format("Hello and welcome!"));
+public class Ejercicio5Emp {
+    public static void main(String[] args) {
+        Emp empleado1 = new Emp("Ismael", 1589.33, "Desarrollo");
+        empleado1.mostrarInfo();
+        System.out.println(empleado1.getNombre() + " " + empleado1.getSalario() + " " +empleado1.getDepartamento());
 
-  for (int i = 1; i <= 5; i++) {
-    //TIP Presione <shortcut actionId="Debug"/> para iniciar la depuración de su código. Hemos creado un punto de interrupción <icon src="AllIcons.Debugger.Db_set_breakpoint"/>
-    // para ti, pero siempre puedes añadir más pulsando <shortcut actionId="ToggleLineBreakpoint"/>.
-    IO.println("i = " + i);
-  }
+        Emp empleado2 = new Emp("Juan", -1589.33, "Programación");
+        empleado2.mostrarInfo();
+        System.out.println(empleado2.getNombre() + " " + empleado2.getSalario() + " " +empleado2.getDepartamento());
+    }
 }
